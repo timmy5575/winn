@@ -1,0 +1,21 @@
+.cd {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  box-shadow: rgba(0,0,0,0.5) 2px 5px 3px 0px;
+  overflow: hidden;
+  min-width: 0;      
+  height: fit-content;
+}
+.ima img {
+  width: 100%;        
+  height: auto;       
+  
+}
+.Category{background-color:rgb(250, 156, 41); border-radius: 4px; font-weight: 100; color: white; padding: 2px 5px 5px 2px; }
+.order{ background-color: green; color: white; width: fit-content; padding: 2px 5px 5px 2px; border: none; border-radius: 5px; }
+.order:hover{ background-color: rgba(0, 128, 0, 0.777);}
+
+.ima2{  padding: 2px 2px 8px 8px; box-sizing: border-box; height: 150px; } 
+.ima2 p{margin-bottom: 15px; } .ima2>p>strong{margin-top: 10px; font-size: 22px;  }

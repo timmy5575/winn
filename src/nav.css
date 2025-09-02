@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+header {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: rgba(0, 0, 0, 0.5) 2px 5px 3px 0px;
+  background-color: rgb(251, 245, 237); 
+  position: relative;
+  z-index: 100;
+}
+
+/* Nav container */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70%;
+  margin: auto;
+}
+
+/* Logo */
+header h2 { 
+  font-size: 22px;
+  font-weight: 1000;
+  color: rgb(0, 128, 0);
+}
+header h2 span {
+  color: rgb(255, 140, 0);
+}
+
+
+.nav-links { 
+  display: flex;
+}
+.nav-links ul {
+  display: flex;
+  gap: 20px;
+}
+.nav-links ul li {
+  list-style: none;
+  color: rgb(0, 128, 0);
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.nav-links ul li:hover {
+ 
+  text-decoration:rgb(255, 140, 0) underline;
+}
+
+/* Menu icon */
+.menu-icon { 
+     visibility: hidden;
+  display: block;
+  font-size: 28px;
+  cursor: pointer;
+  color: rgb(0, 128, 0);
+}
+
+
+@media (max-width: 768px) {
+  /* Hide desktop menu */
+  .nav-links {
+    overflow: hidden;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 300px;
+    height: auto;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    box-shadow: -2px 4px 6px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s ease-in-out; 
+    display: none;
+  }
+
+  .nav-links.open {
+  display: block;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .menu-icon { visibility: visible;
+    display: block;
+  }
+}
